@@ -26,4 +26,31 @@
   border: none!important;
 }
 
+@media (max-width : 600px){
+  .activity-graph {
+    padding: 2rem 0 3rem 0;     
+  }
+  .graphs-section{
+    width: 100%;
+    margin-right: 0;
+  }
+  .recharts-legend-wrapper{
+    top: -15px!important;
+    width: auto;
+  }
+}
+@media (min-width : 601px) and (max-width : 1024px){
+  .activity-graph {
+    padding: 2rem 0 3rem 0;     
+  }
+  .graphs-section{
+    width: 100%;
+    margin-right: 0;
+  }
+  .recharts-legend-wrapper{
+    top: -15px!important;
+    width: auto;
+  }
+
+}
 

@@ -1,5 +1,19 @@
 .performance-graph {
   width: 30%;
+  height: 285px; /* AJOUTEZ CETTE LIGNE */
   background-color: #282d30;
   border-radius: 5px;
+}
+
+@media (max-width : 600px){
+  .performance-graph {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+@media (min-width : 601px) and (max-width : 1024px){
+  .performance-graph {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
 }

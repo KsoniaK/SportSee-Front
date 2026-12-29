@@ -1,6 +1,7 @@
 .average-sessions-graph {
   position: relative;
   width: 30%;
+  height: 285px; /* AJOUTEZ CETTE LIGNE */
   background: #ff0000;
   border-radius: 5px;
 }
@@ -20,4 +21,17 @@
   color: black;
   padding: 5px 8px;
   font-size: 10px;
+}
+
+@media (max-width : 600px){
+  .average-sessions-graph {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+@media (min-width : 601px) and (max-width : 1024px){
+  .average-sessions-graph {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
 }

@@ -15,7 +15,7 @@ function Nav() {
         <NavLink to="/">Accueil</NavLink>
         <NavLink to={"/"}>Profil</NavLink>
         <NavLink to="/404">Réglages</NavLink>
-        <NavLink to="/404">Communauté</NavLink>
+        {/* <NavLink to="/404">Communauté</NavLink> */}
       </nav>
       {/* Nav verticale */}
       <nav className="navY">

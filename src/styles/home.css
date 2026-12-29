@@ -4,3 +4,13 @@
 .buttons a{
   margin-right: 1rem;
 }
+@media (max-width : 600px){
+  .buttons button{
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: .5rem;
+  }
+}
+@media (min-width : 601px) and (max-width : 1024px){
+
+}

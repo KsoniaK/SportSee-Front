@@ -10,3 +10,8 @@ header{
 .user-name{
   color: red;
 }
+@media (max-width : 600px){
+  header{
+    margin-bottom: 0;
+  }
+}
