@@ -11,10 +11,14 @@ function Nav() {
     <>
       {/* Nav horizontale */}
       <nav className="navX">
-        <Link to="/"><img className="logo_img" src={logo} alt="logo" /></Link>
-        <NavLink to="/">Accueil</NavLink>
-        <NavLink to={"/"}>Profil</NavLink>
-        <NavLink to="/404">Réglages</NavLink>
+        <div className="logo-container">
+          <Link to="/"><img className="logo_img" src={logo} alt="logo" /></Link>
+        </div>
+        <section className="navLinks-section">
+          <NavLink to="/">Accueil</NavLink>
+          <NavLink to={"/"}>Profil</NavLink>
+          <NavLink to="/404">Réglages</NavLink>
+        </section>
         {/* <NavLink to="/404">Communauté</NavLink> */}
       </nav>
       {/* Nav verticale */}

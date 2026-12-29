@@ -18,11 +18,12 @@ code {
 @media (max-width : 600px){
   .accueil{
     margin-left: 0;
-    padding: 180px 100px 100px 20px;
+    padding: 140px 100px 100px 20px;
   }
 }
 @media (min-width : 601px) and (max-width : 1024px){
   .accueil{
     margin-left: 0;
+    padding: 140px 100px 100px 20px;
   }
 }

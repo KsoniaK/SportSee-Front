@@ -23,7 +23,7 @@
 @media (max-width : 600px){
   .dashboard{
     margin-left: 0;
-    padding-top: 160px;
+    padding-top: 120px;
   }
   .dashboard-container{
     flex-direction: column;
@@ -40,6 +40,7 @@
 @media (min-width : 601px) and (max-width : 1024px){
   .dashboard{
     margin-left: 0;
+    padding-top: 120px;
   }
   .dashboard-container{
     display: block;

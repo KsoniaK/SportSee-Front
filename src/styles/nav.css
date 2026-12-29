@@ -39,7 +39,15 @@
   justify-content: center; /* centrage vertical */
   gap: 20px;
 }
+.logo-container{
+  width: 10%;
+}
 .logo_img{
+  width: 100%;
+}
+.navLinks-section{
+  display: flex;
+  justify-content: space-around;
   width: 100%;
 }
 .copyright {
@@ -58,24 +66,46 @@
   .navX{
     display: grid;
     padding: 1rem 0 1rem 0;
+    justify-content: space-around;
   }
   .navX a{
     width: 100%;
     text-align: center;
   }
   .logo_img{
-    width: 35%;
+    width: 30%;
     margin-bottom: 1rem;
   }
   .navY{
     display: none;
   }
+  .logo-container{
+    text-align: center;
+    width: 100%;
+  }
+  .navLinks-section{
+    display: flex;
+    justify-content: space-around;
+  }
 }
 @media (min-width : 601px) and (max-width : 1024px){
+  .navX{
+    display: grid;
+    justify-content: space-around;
+  }
   .navY{
     display: none;
   }
-  .navX{
+  .logo-container{
+    text-align: center;
+    width: 100%;
+  }
+  .logo_img{
+    width: 30%;
+    margin-bottom: 1rem;
+  }
+  .navLinks-section{
+    display: flex;
     justify-content: space-around;
   }
 }
