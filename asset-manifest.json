@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/SportSee-Front/static/css/main.701fdd68.css",
+    "main.css": "/SportSee-Front/static/css/main.4fe5ccee.css",
     "main.js": "/SportSee-Front/static/js/main.6999af60.js",
     "static/js/787.daa3bcfd.chunk.js": "/SportSee-Front/static/js/787.daa3bcfd.chunk.js",
     "static/media/logo-3.png": "/SportSee-Front/static/media/logo-3.c16051107fb3361d3020.png",
     "index.html": "/SportSee-Front/index.html",
-    "main.701fdd68.css.map": "/SportSee-Front/static/css/main.701fdd68.css.map",
+    "main.4fe5ccee.css.map": "/SportSee-Front/static/css/main.4fe5ccee.css.map",
     "main.6999af60.js.map": "/SportSee-Front/static/js/main.6999af60.js.map",
     "787.daa3bcfd.chunk.js.map": "/SportSee-Front/static/js/787.daa3bcfd.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.701fdd68.css",
+    "static/css/main.4fe5ccee.css",
     "static/js/main.6999af60.js"
   ]
 }
