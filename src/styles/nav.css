@@ -75,6 +75,9 @@
   .navY{
     display: none;
   }
+  .navX{
+    justify-content: space-around;
+  }
 }
 
 
